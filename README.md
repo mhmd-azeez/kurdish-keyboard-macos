@@ -6,17 +6,20 @@ Sorani Kurdish with the keys where Ubuntu's Kurdish layout puts them and the Kur
 
 ## Install
 
-1. Download the repository (green **Code** button, **Download ZIP**) and unzip it.
-2. Double-click **Install-Kurdish-Keyboard.command**. If macOS blocks it, right-click it, choose Open, then Open again.
-3. In the Keyboard settings window that opens, click +, search for "Kurdish", and add it. It sits under **Others**
+[Download the installer](https://github.com/mhmd-azeez/kurdish-keyboard-macos/releases/latest/download/Kurdish-Keyboard.pkg) and double-click it. It is signed and notarized by Apple, so macOS opens it without warnings.
+
+Then open **System Settings > Keyboard > Input Sources**, click **+**, search for "Kurdish", and add it. It is under **Others**.
+
 ![Adding the input source](images/add-source.png)
 
 The entry is greyed out in the picture only because it was already added there.
 
-Then switch to it from the input menu in the menu bar.
+## Manual install
+
+If you prefer not to run an installer, copy `Kurdish-CKB.keylayout` and `Kurdish-CKB.icns` into `~/Library/Keyboard Layouts` (Finder > Go > Go to Folder), log out and back in, then add it as above.
 
 ## Remove
 
-Double-click **Uninstall-Kurdish-Keyboard.command**, then remove "Kurdish" from Input Sources if it is still listed.
+Remove "Kurdish" from Input Sources, then delete `Kurdish-CKB.keylayout` and `Kurdish-CKB.icns` from `/Library/Keyboard Layouts`.
 
 ![Input menu](images/menu.png)
